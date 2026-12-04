@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "login": "naidrahiqa",
+  "seed": "#38BDF8",
+  "seedFromAvatar": false,
+  "scheme": "expressive",
+  "motion": true,
+  "iconFill": true,
+  "order": ["hero", "socials", "about", "stack", "projects", "stats", "streak", "wave", "buttons"],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Faqih Ardian Syah",
+    "subtitle": "TKJ student from Jepara. I build Android kernels, IoT systems and security tooling.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      { "icon": "location_on", "label": "Jepara, Indonesia" },
+      { "icon": "code", "label": "C · Kotlin · TypeScript" }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      { "icon": "school", "label": "TKJ student — Jepara, Indonesia" },
+      { "icon": "memory", "label": "Android custom kernels (4.14 / 4.19) · KernelSU & SUSFS" },
+      { "icon": "sensors", "label": "IoT builder — Aqua Safe Monitor for OPSI 2026" },
+      { "icon": "trophy", "label": "LKS Kab. Jepara 2026 — 2nd place, ITNSA" },
+      { "icon": "shield", "label": "CTF player — IONIC, Techcomfest, POLRI, Waskita Manunggal" },
+      { "icon": "bolt", "label": "I treat AI as a collaborator, not a crutch." }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Kernel & low-level",
+        "items": [
+          { "icon": "brand:cplusplus", "label": "C / C++20" },
+          { "icon": "brand:llvm", "label": "LLVM / Clang" },
+          { "icon": "brand:linux", "label": "Linux 4.14 – 4.19" },
+          { "icon": "brand:magisk", "label": "KernelSU / SUSFS" },
+          { "icon": "brand:rust", "label": "Rust" }
+        ]
+      },
+      {
+        "title": "Languages",
+        "items": [
+          { "icon": "brand:kotlin", "label": "Kotlin" },
+          { "icon": "brand:typescript", "label": "TypeScript" },
+          { "icon": "brand:go", "label": "Go" },
+          { "icon": "brand:python", "label": "Python" },
+          { "icon": "brand:gnubash", "label": "Bash" }
+        ]
+      },
+      {
+        "title": "IoT & hardware",
+        "items": [
+          { "icon": "brand:arduino", "label": "Arduino" },
+          { "icon": "brand:espressif", "label": "ESP32" },
+          { "icon": "brand:mediatek", "label": "MediaTek" },
+          { "icon": "brand:arm", "label": "ARM" }
+        ]
+      },
+      {
+        "title": "Network & security",
+        "items": [
+          { "icon": "brand:cisco", "label": "Cisco" },
+          { "icon": "brand:mikrotik", "label": "MikroTik" },
+          { "icon": "brand:wireshark", "label": "Wireshark" },
+          { "icon": "brand:wireguard", "label": "WireGuard" },
+          { "icon": "brand:kalilinux", "label": "Kali Linux" }
+        ]
+      },
+      {
+        "title": "Web & apps",
+        "items": [
+          { "icon": "brand:nextdotjs", "label": "Next.js" },
+          { "icon": "brand:react", "label": "React" },
+          { "icon": "brand:tailwindcss", "label": "Tailwind" },
+          { "icon": "brand:supabase", "label": "Supabase" },
+          { "icon": "brand:laravel", "label": "Laravel" },
+          { "icon": "brand:docker", "label": "Docker" }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "android_kernel_xiaomi_selene",
+      "aqua-safe-monitor",
+      "spoof-fierce",
+      "android_kernel_xiaomi_fire",
+      "kernel-ci-kit",
+      "FetchVid"
+    ],
+    "overrides": {
+      "android_kernel_xiaomi_selene": {
+        "text": "Phrolova Kernel — custom 4.14 kernel for Redmi 10 2022 (selene), KernelSU & SUSFS ready.",
+        "icon": "brand:android",
+        "shape": "cookie"
+      },
+      "aqua-safe-monitor": {
+        "text": "Real-time IoT water quality monitoring — ESP32 + Supabase + React (OPSI 2026).",
+        "icon": "sensors",
+        "shape": "clover"
+      },
+      "spoof-fierce": {
+        "text": "Device spoofing and per-game FPS unlock — Zygisk module with a WebUI (KernelSU Next).",
+        "icon": "brand:magisk",
+        "shape": "sunny"
+      },
+      "android_kernel_xiaomi_fire": {
+        "text": "Custom kernel for Redmi 12 Fire T/U on MIUI 14 and HyperOS 1.",
+        "icon": "brand:android",
+        "shape": "flower"
+      },
+      "kernel-ci-kit": {
+        "text": "Reusable GitHub Actions toolkit for Android kernels: Clang cache, ccache, AnyKernel3, releases.",
+        "icon": "brand:githubactions",
+        "shape": "cookie"
+      },
+      "FetchVid": {
+        "text": "Batch downloader for Reels, TikTok and Instagram — Go + Wails, single binary.",
+        "icon": "download",
+        "shape": "clover"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      { "icon": "brand:github", "url": "https://github.com/naidrahiqa" },
+      { "icon": "brand:gitlab", "url": "https://gitlab.com/naidrahiqa" },
+      { "icon": "brand:instagram", "url": "https://instagram.com/naidrahiqa" },
+      { "icon": "brand:telegram", "url": "https://t.me/naidrahiqa" },
+      { "icon": "work", "url": "https://linkedin.com/in/naidrahiqa" },
+      { "icon": "brand:gmail", "url": "mailto:faqihardiansyah89@gmail.com" }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      { "icon": "language", "label": "My portfolio", "url": "https://naidrahiqa.vercel.app", "style": "filled" },
+      { "icon": "book_2", "label": "All repositories", "url": "https://github.com/naidrahiqa?tab=repositories", "style": "tonal" }
+    ],
+    "card": true
+  }
+}

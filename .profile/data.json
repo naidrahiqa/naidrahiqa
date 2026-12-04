@@ -1,0 +1,453 @@
+{
+ "key": "319b565d",
+ "stars": 2,
+ "contributions": 4093,
+ "repos": 27,
+ "followers": 1,
+ "languages": [
+  [
+   "C",
+   2296280336
+  ],
+  [
+   "Assembly",
+   22769770
+  ],
+  [
+   "Perl",
+   2600993
+  ],
+  [
+   "Python",
+   1947438
+  ],
+  [
+   "QML",
+   1251040
+  ],
+  [
+   "C++",
+   1227931
+  ],
+  [
+   "TypeScript",
+   1043624
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 1,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 4,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 55,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 32,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 27,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 18,
+    "day": 4,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 4,
+  "longest": 208
+ },
+ "pins": [
+  {
+   "name": "android_kernel_xiaomi_mt6768",
+   "url": "https://github.com/naidrahiqa/android_kernel_xiaomi_mt6768",
+   "text": "Selene S Vendor 4.19",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_xiaomi_selene",
+   "url": "https://github.com/naidrahiqa/android_kernel_xiaomi_selene",
+   "text": "Phrolova Kernel - custom Linux 4.14 kernel for Xiaomi Redmi 10 2022 (selene)",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "LKS-SMK-Ke-34-KAB.JEPARA-ITNSA.",
+   "url": "https://github.com/naidrahiqa/LKS-SMK-Ke-34-KAB.JEPARA-ITNSA.",
+   "text": "LKS SMK Ke-34 Jepara Regency (ITNSA) - Linux & Cisco networking competition modules",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "cisco",
+    "competition",
+    "linux",
+    "networking",
+    "packet-tracer"
+   ]
+  },
+  {
+   "name": "android_kernel_xiaomi_fire",
+   "url": "https://github.com/naidrahiqa/android_kernel_xiaomi_fire",
+   "text": "Custom Kernel Redmi 12 Fire T/U (MIUI 14 & HyperOS 1)",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "spoof-fierce",
+   "url": "https://github.com/naidrahiqa/spoof-fierce",
+   "text": "Device spoofing & per-game FPS unlock (Zygisk, WebUI) - KernelSU Next module (Redmi 12 fire & Redmi 10 selene)",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "LKS-SMK-Ke-34-KAB.JEPARA-ITNSA.",
+   "url": "https://github.com/naidrahiqa/LKS-SMK-Ke-34-KAB.JEPARA-ITNSA.",
+   "text": "LKS SMK Ke-34 Jepara Regency (ITNSA) - Linux & Cisco networking competition modules",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "cisco",
+    "competition",
+    "linux",
+    "networking",
+    "packet-tracer"
+   ]
+  },
+  {
+   "name": "xnu-kernel-xiaomi-selene",
+   "url": "https://github.com/naidrahiqa/xnu-kernel-xiaomi-selene",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_xiaomi_selene_k66",
+   "url": "https://github.com/naidrahiqa/android_kernel_xiaomi_selene_k66",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "kaeru",
+   "url": "https://github.com/naidrahiqa/kaeru",
+   "text": "ARMv7 payload that provides arbitrary code execution on MediaTek bootloaders",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "belajar-asas",
+   "url": "https://github.com/naidrahiqa/belajar-asas",
+   "text": "Web Latihan Soal & Simulasi CBT ASAS Gasal Kelas 12 SMK (7 Mapel Lengkap)",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_xiaomi_mt6769",
+   "url": "https://github.com/naidrahiqa/android_kernel_xiaomi_mt6769",
+   "text": "test",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "leica_cam_selene",
+   "url": "https://github.com/naidrahiqa/leica_cam_selene",
+   "text": "Leica Camera 5.0 patch for Redmi 10 / Redmi 10 2022 (selene / MT6768)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "selene-releases",
+   "url": "https://github.com/naidrahiqa/selene-releases",
+   "text": "EsTehAnget Kernel releases for Xiaomi Redmi 10 2022 (selene) — MT6768",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "kernel-ci-kit",
+   "url": "https://github.com/naidrahiqa/kernel-ci-kit",
+   "text": "Reusable GitHub Actions toolkit for Android kernels: cached Clang toolchain, ccache, AnyKernel3 zip, GitHub Release, Telegram notify",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_xiaomi_mt6768",
+   "url": "https://github.com/naidrahiqa/android_kernel_xiaomi_mt6768",
+   "text": "Selene S Vendor 4.19",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "rk-r75-wired-recovery",
+   "url": "https://github.com/naidrahiqa/rk-r75-wired-recovery",
+   "text": "RK R75 Wired keyboard recovery toolkit - flash via ST-Link SWD",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "cachyos-rice",
+   "url": "https://github.com/naidrahiqa/cachyos-rice",
+   "text": "EndeavourOS Caelestia rice: Hyprland + Material You + blur + SDDM sync",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
+   "topics": [
+    "dotfiles",
+    "hyprland",
+    "linux",
+    "material-you",
+    "quickshell",
+    "ricing",
+    "wayland"
+   ]
+  },
+  {
+   "name": "dashboard-kelas",
+   "url": "https://github.com/naidrahiqa/dashboard-kelas",
+   "text": "Classroom seat arrangement dashboard - Android app (Jetpack Compose)",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "gitload-dump",
+   "url": "https://github.com/naidrahiqa/gitload-dump",
+   "text": "Dump Android OTA payloads into partition images via GitHub Actions - zero local setup",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "aqua-safe-monitor-android",
+   "url": "https://github.com/naidrahiqa/aqua-safe-monitor-android",
+   "text": "Android app for AquaSafe Monitor - real-time water quality monitoring",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "naidrahiqa-porto",
+   "url": "https://github.com/naidrahiqa/naidrahiqa-porto",
+   "text": "Personal portfolio and school project showcase - Next.js, TypeScript, Supabase, Vercel",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "kti-dashboard",
+   "url": "https://github.com/naidrahiqa/kti-dashboard",
+   "text": "Absensi, manajemen kas & keaktifan KTI (Next.js + Google Sheets)",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "catchido",
+   "url": "https://github.com/naidrahiqa/catchido",
+   "text": "Photo scraper with dedup & organizer for KR/CN/JP idols - multi-platform TUI tool",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_xiaomi_selene",
+   "url": "https://github.com/naidrahiqa/android_kernel_xiaomi_selene",
+   "text": "Phrolova Kernel - custom Linux 4.14 kernel for Xiaomi Redmi 10 2022 (selene)",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_xiaomi_fire",
+   "url": "https://github.com/naidrahiqa/android_kernel_xiaomi_fire",
+   "text": "Custom Kernel Redmi 12 Fire T/U (MIUI 14 & HyperOS 1)",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "FetchVid",
+   "url": "https://github.com/naidrahiqa/FetchVid",
+   "text": "Batch downloader Reels/TikTok/Instagram (Go + Wails, single .exe)",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "naidrahiqa",
+   "url": "https://github.com/naidrahiqa/naidrahiqa",
+   "text": "GitHub profile README",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "ScoreWave",
+   "url": "https://github.com/naidrahiqa/ScoreWave",
+   "text": "Live multi-sport scoreboard with real-time sockets & AI commentary (Gemini)",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "reboisasi",
+   "url": "https://github.com/naidrahiqa/reboisasi",
+   "text": "Daily GitHub Actions bot that plants random commits to keep your contribution graph green",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "kasirin_aja",
+   "url": "https://github.com/naidrahiqa/kasirin_aja",
+   "text": "Web-based point of sale (Laravel) for product management & cashier transactions",
+   "fork": false,
+   "stars": 0,
+   "language": "Blade",
+   "topics": []
+  },
+  {
+   "name": "aqua-safe-monitor",
+   "url": "https://github.com/naidrahiqa/aqua-safe-monitor",
+   "text": "Real-time IoT water quality monitoring web app (OPSI 2026) - ESP32 + Supabase + React",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  }
+ ]
+}
