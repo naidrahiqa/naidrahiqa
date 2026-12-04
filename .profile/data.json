@@ -1,13 +1,13 @@
 {
- "key": "319b565d",
+ "key": "80448c0c",
  "stars": 2,
- "contributions": 4093,
+ "contributions": 4091,
  "repos": 27,
  "followers": 1,
  "languages": [
   [
    "C",
-   2296280336
+   2296277605
   ],
   [
    "Assembly",
@@ -19,7 +19,7 @@
   ],
   [
    "Python",
-   1947438
+   1878051
   ],
   [
    "QML",
@@ -149,8 +149,8 @@
  },
  "pins": [
   {
-   "name": "android_kernel_xiaomi_mt6768",
-   "url": "https://github.com/naidrahiqa/android_kernel_xiaomi_mt6768",
+   "name": "android_kernel_xiaomi_mt6768_k419",
+   "url": "https://github.com/naidrahiqa/android_kernel_xiaomi_mt6768_k419",
    "text": "Selene S Vendor 4.19",
    "fork": true,
    "stars": 0,
@@ -289,8 +289,8 @@
    "topics": []
   },
   {
-   "name": "android_kernel_xiaomi_mt6768",
-   "url": "https://github.com/naidrahiqa/android_kernel_xiaomi_mt6768",
+   "name": "android_kernel_xiaomi_mt6768_k419",
+   "url": "https://github.com/naidrahiqa/android_kernel_xiaomi_mt6768_k419",
    "text": "Selene S Vendor 4.19",
    "fork": true,
    "stars": 0,
