@@ -1,13 +1,13 @@
 {
- "key": "920eeccf",
+ "key": "1b369435",
  "stars": 2,
- "contributions": 4099,
- "repos": 27,
+ "contributions": 4140,
+ "repos": 28,
  "followers": 1,
  "languages": [
   [
    "C",
-   2296278440
+   2296918103
   ],
   [
    "Assembly",
@@ -136,19 +136,19 @@
     "today": false
    },
    {
-    "c": 26,
+    "c": 27,
     "day": 4,
     "today": false
    },
    {
-    "c": 0,
+    "c": 40,
     "day": 5,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 5,
   "longest": 208
  },
  "pins": [
@@ -219,6 +219,15 @@
     "networking",
     "packet-tracer"
    ]
+  },
+  {
+   "name": "indicators",
+   "url": "https://github.com/naidrahiqa/indicators",
+   "text": "Pine Script (TradingView) trading indicators with explicit formulas and real references: standalone components plus one combined indicator.",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
   },
   {
    "name": "xnu-kernel-xiaomi-selene",
