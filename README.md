@@ -16,6 +16,8 @@
 
 <a href="https://github.com/naidrahiqa/kernel-ci-kit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-kernel-ci-kit-dark.svg"><img src="assets/project-kernel-ci-kit-light.svg" width="49%" alt="kernel-ci-kit"></picture></a>&nbsp;<a href="https://github.com/naidrahiqa/FetchVid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-fetchvid-dark.svg"><img src="assets/project-fetchvid-light.svg" width="49%" alt="FetchVid"></picture></a>
 
+<a href="https://github.com/naidrahiqa/dashboard-kelas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dashboard-kelas-dark.svg"><img src="assets/project-dashboard-kelas-light.svg" width="49%" alt="dashboard-kelas"></picture></a>&nbsp;<a href="https://github.com/naidrahiqa/ScoreWave"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-scorewave-dark.svg"><img src="assets/project-scorewave-light.svg" width="49%" alt="ScoreWave"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>

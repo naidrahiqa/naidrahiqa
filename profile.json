@@ -216,7 +216,9 @@
       "anunungbot",
       "indicators",
       "kernel-ci-kit",
-      "FetchVid"
+      "FetchVid",
+      "dashboard-kelas",
+      "ScoreWave"
     ],
     "overrides": {
       "EsTehAnget-Release": {
@@ -258,6 +260,16 @@
         "text": "Batch downloader for Reels, TikTok and Instagram — Go + Wails, single binary.",
         "icon": "download",
         "shape": "clover"
+      },
+      "dashboard-kelas": {
+        "text": "MyKelasNich — Android classroom seat dashboard with no-repeat shuffle (Kotlin + Compose).",
+        "icon": "brand:android",
+        "shape": "clover"
+      },
+      "ScoreWave": {
+        "text": "Live multi-sport scoreboard with real-time sockets and AI commentary (Gemini).",
+        "icon": "sports_esports",
+        "shape": "sunny"
       }
     },
     "empty": "No description yet.",
